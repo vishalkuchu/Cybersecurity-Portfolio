@@ -6,9 +6,9 @@ This repository organizes cleaned-up security labs, incident analyses, risk asse
 
 ## Repository Structure
 
-* **`incident-response/`** — Incident reports, NIST CSF-aligned response breakdowns, and incident handler logs covering SYN floods, ICMP/DNS anomalies, phishing, and credential/access risks.
-* **`network-and-risk/`** — Security audit recommendations, asset inventories, risk scoring matrices, and vulnerability/access-control assessment reports.
-* **`linux-and-automation/`** — Linux file and directory permission hardening (`chmod`, `ls -la`) alongside Python scripts for managing allow-lists and automating security tasks.
+* **`Incident Response`** — Incident reports, NIST CSF-aligned response breakdowns, and incident handler logs covering SYN floods, ICMP/DNS anomalies, phishing, and credential/access risks.
+* **`Network and Risk`** — Security audit recommendations, asset inventories, risk scoring matrices, and vulnerability/access-control assessment reports.
+* **`Linux and Automation`** — Linux file and directory permission hardening (`chmod`, `ls -la`) alongside Python scripts for managing allow-lists and automating security tasks.
 
 ## Core Tools & Concepts
 
